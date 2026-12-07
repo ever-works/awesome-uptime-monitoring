@@ -5,11 +5,11 @@ A curated directory of uptime, cron/heartbeat, synthetic and website monitoring 
 ## 📑 Table of Contents
 
 - [Cron & Heartbeat Monitoring (10)](#cron--heartbeat-monitoring)
-- [Open-Source & Self-Hosted (73)](#open-source--self-hosted)
+- [Open-Source & Self-Hosted (75)](#open-source--self-hosted)
 - [SSL & Domain Monitoring (7)](#ssl--domain-monitoring)
 - [Status Pages (39)](#status-pages)
 - [Synthetic & API Monitoring (17)](#synthetic--api-monitoring)
-- [Uptime & Website Monitoring (77)](#uptime--website-monitoring)
+- [Uptime & Website Monitoring (78)](#uptime--website-monitoring)
 
 
 ## Cron & Heartbeat Monitoring
@@ -78,7 +78,9 @@ A curated directory of uptime, cron/heartbeat, synthetic and website monitoring 
 - [Server-Status](https://github.com/Pryx/server-status) - Server status monitoring tool. ([Read more](/details/server-status-pryx.md)) `Open Source` `Self Hosted` `Monitoring`
 - [SevOne](https://www.sevone.com) - SevOne is a commercial network performance monitoring platform written in C, C++, and PHP. It uses MySQL for data storage, offers auto-discovery, SNMP, syslog, plugins, trending, trend prediction, triggers, a full-control web app, distributed monitoring, and inventory under a commercial license. ([Read more](/details/sevone.md)) `Commercial` `Network Performance` `IBM`
 - [SigNoz](https://signoz.io) - Open-source observability platform for cloud-native applications, offering metrics, traces, and logs in a single pane. MIT licensed with 32,691 stars on GitHub. Provides comprehensive monitoring and troubleshooting for microservices architectures. ([Read more](/details/signoz.md)) `Open Source` `Self Hosted` `Observability`
+- [SiteWatcher](https://github.com/NikKurkov/sitewatcher) - SiteWatcher is an open-source, self-hosted website monitor that runs with Docker Compose. It checks HTTP status and response time, HTTPS certificate and domain expiry, expected page content, and IP, port and blocklist changes, sends alerts by email or Telegram, and publishes public or private status pages. MIT licensed. ([Read more](/details/sitewatcher.md)) `Open Source` `Self Hosted` `Uptime Monitoring` `SSL` `Domain Monitoring` `Status Pages` `Docker` `MIT`
 - [SolarWinds](https://www.solarwinds.com) - SolarWinds is a commercial IT management and network monitoring platform written in .NET. It uses SQL for data storage, offers auto-discovery, SNMP, syslog, plugins, trending, trend prediction, triggers, a full-control web app, distributed monitoring, and inventory under a commercial license. ([Read more](/details/solarwinds.md)) `Commercial` `Network Monitoring` `IT Management`
+- [SolidPing](https://www.solidping.io) - Open-source (AGPL-3.0) uptime monitoring server in Go with 44 check types (HTTP, TCP, DNS, ICMP, TLS certificates, heartbeats, browser checks and more), multi-region checks, private agents for internal networks, status pages and alerting. Free to self-host as a single binary or container; hosted version with a free tier. ([Read more](/details/solidping.md)) `Open Source` `Self Hosted` `Uptime Monitoring` `Status Pages` `Heartbeat` `SSL` `Distributed Monitoring` `Docker` `Free Tier`
 - [Static status](https://github.com/Cyclenerd/static_status) - Bash script to generate a static status page. ([Read more](/details/static-status.md)) `Open Source` `Self Hosted` `Status Pages`
 - [Statping-ng](https://github.com/statping-ng/statping-ng) - Fork of Statping with active maintenance and modern features. Self-hosted status page tool with beautiful status pages, multiple database support, mobile app, and metrics and graphs. ([Read more](/details/statping-ng.md)) `Open Source` `Self Hosted` `Status Pages`
 - [Statsig's Status Page](https://github.com/statsig-io/statuspage) - A simple, pure HTML/JS, zero-dependency status page powered by GitHub Pages and Actions. ([Read more](/details/statsig-status-page.md)) `Open Source` `Self Hosted` `Status Pages`
@@ -175,6 +177,7 @@ A curated directory of uptime, cron/heartbeat, synthetic and website monitoring 
 
 ## Uptime & Website Monitoring
 
+- [12happy](https://www.12hpy.com/?utm_source=ever-works&utm_medium=listing&utm_campaign=listings-2026-11) - Hosted uptime monitoring and public status pages for websites, APIs, servers and cron jobs. Every failure is confirmed from a second location before alerting. Free plan with 50 monitors checked every 5 minutes; Pro from $12 a month. ([Read more](/details/12happy.md)) `Uptime Monitoring` `Status Pages` `Heartbeat Monitoring` `Free Plan` `MCP`
 - [Accesserty Pulse](https://accesserty.com/) - Accesserty Pulse monitors interaction signals and detectable accessibility risks on live websites. Offers free plans for everyone and a 14-day Pro trial. ([Read more](/details/accesserty-pulse.md)) `Free Plan` `Accessibility` `Web Monitoring`
 - [AcumenLogs](https://www.acumenlogs.com) - First class uptime and synthetic monitoring service offering API monitoring, WHOIS & SSL monitoring, global uptime monitoring, and status pages. Provides synthetic monitoring using real Chrome with AI prompt-based journey generation, Lighthouse monitoring, and video recording. ([Read more](/details/acumenlogs.md)) `API` `SSL` `Status Pages`
 - [AlertKick](https://alertkick.com/) - Server security (eBPF agent for Linux), uptime monitoring, on-call alerting/status pages in one product. Free tier includes 10 uptime monitors and heartbeats, 5-minute check intervals, 7-day retention. ([Read more](/details/alertkick.md)) `Free Plan` `Server Security` `Uptime Monitoring` `On Call Alerting`
